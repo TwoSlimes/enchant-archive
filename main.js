@@ -156,7 +156,7 @@ function importData(importedData) {
 		data[i].zoom = 236/data[i].size
 		data[i].number = i
 		
-		data[i].src = '/img/spritesheet '+data[i].size+'px.webp'
+		data[i].src = '/enchant-archive/img/spritesheet '+data[i].size+'px.webp'
 		
 		if (data[i].offsetX == undefined) {data[i].offsetX = -(data[i].posX*data[i].size)};
 		if (data[i].offsetY == undefined) {data[i].offsetY = -(data[i].posY*data[i].size)};
