@@ -1,0 +1,85 @@
+body {
+	background-color:#052571;
+	color:white;
+	font-family: Fredoka;
+}
+.enchant-image {
+	object-position: 50% 50%;
+	background-repeat: no-repeat;
+	cursor: pointer;
+}
+.image-wrapper {
+	width: 236px;
+	height: 236px;
+	display: inline-flex;
+	justify-content: center;
+}
+#content {
+	line-height: 0px;
+	text-align: center;
+}
+a {
+	color:#0ff;
+}
+.tooltipAnchor {
+	position:absolute;
+	margin: auto;
+}
+.tooltip {
+	background-color: white;
+	border: 1px solid gray;
+	color: black;
+	line-height: normal;
+	padding: 0px 2px 2px 2px;
+	text-align: center;
+}
+button {
+	cursor: pointer;
+	color:white;
+	font-family: Fredoka;
+	background-image: linear-gradient(#2ddc24, #16d400);
+	border: solid 2px #138400;
+	border-radius: 7px;
+	-webkit-text-stroke: #138400 3px;
+	paint-order: stroke fill;
+}
+select {
+	cursor: pointer;
+	color: white;
+	font-family: Fredoka;
+	background-image: linear-gradient(#2ddc24, #16d400);
+	border: solid 2px #138400;
+	border-radius: 7px;
+	-webkit-text-stroke: #138400 3px;
+	paint-order: stroke fill;
+}
+option {	
+	color: black;
+}
+#countResults {
+	background: 
+		repeating-conic-gradient(#1d457a 0% 25%, #163e73 0% 50%) 
+		50% / 50px 50px;
+	border: 2px solid #00fbff;
+	border-radius: 5px;
+	padding: 4px;
+	display: none;
+	position: absolute;
+	margin-left: 300px;
+	-webkit-text-stroke: #000 1px;
+	paint-order: stroke fill;
+}
+input {
+	background-color: #00183d;
+	border-radius: 13px;
+	font-family: Fredoka;
+	color: white;
+	border: none;
+	padding: 0px 5px 0px 5px;
+}
+#enchant-tier {
+	width: 37px;
+}
+#chao-level {
+	width: 50px;
+}
